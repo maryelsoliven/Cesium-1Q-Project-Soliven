@@ -1,0 +1,140 @@
+body {
+    font-family: 'times new roman', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(238, 204, 153);
+
+}
+
+a {
+    text-decoration: center;
+    color: rgb(0, 0, 0);
+    padding: 5px;
+}
+
+.header {
+    background-color: pink;
+    padding: 10px;
+    display: flex;
+}
+
+
+.header img {
+    width: 64px;
+    height: 64px;
+
+}
+
+.navbar {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-left: auto;
+}
+
+.navactive a {
+    color: blue;
+}
+
+.hope {
+    text-align: center;
+    font-size: 30px;
+}
+
+.section1 p {
+    font-size: 25px;
+}
+
+.section1 {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.section1 img {
+    width: 400px;
+    height: 400px;
+    align-self: flex-start;
+}
+
+.section2 {
+    display: flex;
+    gap: 30px;
+
+}
+
+.section2 img {
+    width: 400px;
+    height: 400px;
+}
+
+.section2 p {
+    font-size: 25px;
+}
+
+.goals p {
+    font-size: 25px;
+}
+
+.bold {
+    font-weight: bold
+}
+
+.graph {
+    display: flex;
+    padding-left: 600px;
+    align-items: left;
+    font-size: 30px;
+}
+
+.section3 img {
+    width: 1500px;
+    height: 400px;
+    align-self: flex-start;
+}
+
+.section3 p {
+    font-size: 25px;
+}
+
+.section4 {
+    display: flex;
+}
+
+.section4 img {
+    width: 400px;
+    height: 300px;
+    float: left;
+    margin-right: 20px;
+}
+
+.section4 p {
+    font-size: 25px;
+}
+
+.section5 {
+    display: flex;
+    gap: 30px;
+}
+
+.section5 p {
+    font-size: 25px;
+    width: 100%;
+}
+
+.section5 img {
+    width: 400px;
+    height: 300px;
+    align-self: flex-start;
+
+}
+
+.My p {
+    font-size: 25px;
+}
+
+.I {
+    font-size: 25px;
+}
+
+.Gov {
+    margin-left: 1650px;
+}
